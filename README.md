@@ -1,2 +1,2 @@
-# ISA591_LoanDefault_FinalProject
+# Loan Default Predictive Model 
 Build a machine learning model to predict loan defaults, helping financial institutions assess risk and make more informed lending decisions.
