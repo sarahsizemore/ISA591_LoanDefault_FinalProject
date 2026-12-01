@@ -1,0 +1,8 @@
+Model,Hyperparameters,Threshold,Accuracy,Precision,Recall,F1 Score,ROC-AUC,Time (seconds)
+XGBoost,"{'learning_rate': 0.1, 'max_depth': 4, 'n_estimators': 250}",0.1913,0.651,0.3192,0.688,0.4361,0.7231,32.4
+Gradient Boosting,"{'learning_rate': 0.1, 'max_depth': 5, 'n_estimators': 150}",0.1928,0.6562,0.321,0.6745,0.435,0.7208,316.19
+Logistic Regression,"{'C': 10, 'penalty': 'l2', 'solver': 'lbfgs'}",0.1914,0.6477,0.316,0.6834,0.4322,0.7173,3.04
+Neural Network,"{'activation': 'relu', 'batch_size': 256, 'hidden_layer_sizes': (128, 64, 32), 'learning_rate_init': 0.01}",0.155,0.6353,0.3096,0.6987,0.4291,0.7155,49.65
+Random Forest,"{'criterion': 'entropy', 'max_depth': 15, 'n_estimators': 200, 'max_samples': 0.7}",0.1894,0.6284,0.3055,0.7026,0.4259,0.7149,19.57
+Bagging,"{'max_samples': 0.5, 'n_estimators': 50, 'base_tree_max_depth': 10}",0.2018,0.6569,0.3165,0.6461,0.4249,0.7113,16.89
+Decision Tree,"{'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 10, 'min_samples_split': 20}",0.2165,0.6525,0.3084,0.6209,0.4121,0.6925,8.75
